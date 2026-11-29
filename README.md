@@ -5,6 +5,8 @@
 > **Team:** Anton Gilchrist A, Dev Arjun G, Jabin Joseph M  
 > **Domain:** Agri-Tech / Sustainable Food Systems  
 > **Stack:** Python · FastAPI · React · PPO (Stable-Baselines3) · Gymnasium
+>
+> **Status:** this version is complete and deployed. A from-scratch rebuild with a more rigorous RL-vs-baseline evaluation is in progress at [BSF-proteinsV2](https://github.com/Anton-gil/BSF-proteinsV2).
 
 ---
 
